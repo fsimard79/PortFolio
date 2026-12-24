@@ -1,0 +1,22 @@
+Portfolio de Frédérick Simard
+=============================
+
+Contenu
+- index.html ............ le portfolio (Atelier CAD 2D, Bureau Facile, Métré Plan
+                          et le Convertisseur universel sont intégrés dedans)
+- minisig-pro/ .......... MiniSIG Pro et son moteur Python (Pyodide 314.0.7)
+- downloads/ ............ Phare-Windows.zip et Phare-Android.zip
+
+Mettre le site en ligne
+- Envoyez tout le dossier « frederick-simard » chez votre hébergeur
+  (GitHub Pages, Netlify, OVH...) en gardant la même structure.
+  La page d'accueil est index.html.
+
+Ouvrir sur l'ordinateur
+- Double-cliquez sur index.html : le portfolio et les applications fonctionnent.
+- MiniSIG Pro : en ouvrant le fichier directement, la fenêtre Python
+  télécharge son moteur sur Internet. Pour tout avoir hors ligne, lancez un petit
+  serveur dans ce dossier :  python -m http.server 8000
+  puis ouvrez http://localhost:8000
+- Les polices de caractères viennent de Google Fonts (Internet). Sans Internet,
+  le site utilise les polices du système.
